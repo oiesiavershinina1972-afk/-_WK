@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Пост WK</title>
+    <style>
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #e9eefc;
+        --muted: #a9b4d0;
+        --accent: #6aa6ff;
+        --accent2: #8b5cf6;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: radial-gradient(900px 500px at 10% 0%, rgba(106, 166, 255, 0.25), transparent 60%),
+          radial-gradient(700px 400px at 90% 10%, rgba(139, 92, 246, 0.22), transparent 60%),
+          var(--bg);
+        color: var(--text);
+      }
+      .wrap {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 28px 16px 48px;
+      }
+      .card {
+        background: rgba(17, 26, 46, 0.86);
+        border: 1px solid rgba(169, 180, 208, 0.2);
+        border-radius: 18px;
+        padding: 22px;
+        box-shadow: 0 18px 50px rgba(0,0,0,0.35);
+        backdrop-filter: blur(8px);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 26px;
+        letter-spacing: 0.2px;
+      }
+      .sub {
+        margin: 0 0 18px;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      li {
+        padding: 14px 14px;
+        border-radius: 14px;
+        border: 1px solid rgba(169, 180, 208, 0.18);
+        background: rgba(10, 16, 32, 0.35);
+        margin-bottom: 12px;
+      }
+      .bullet-title {
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+      .bullet-text {
+        color: var(--muted);
+        line-height: 1.4;
+      }
+      .cta {
+        margin-top: 18px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(169, 180, 208, 0.18);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .phone {
+        color: var(--muted);
+        line-height: 1.4;
+      }
+      .btn {
+        appearance: none;
+        border: 0;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 16px;
+        border-radius: 14px;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+        color: #0b1220;
+        font-weight: 800;
+        box-shadow: 0 12px 30px rgba(106, 166, 255, 0.25);
+        transition: transform 0.08s ease-in-out;
+        white-space: nowrap;
+      }
+      .btn:active { transform: translateY(1px); }
+      footer {
+        margin-top: 16px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      @media (max-width: 520px) {
+        h1 { font-size: 22px; }
+        .card { padding: 18px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card" role="article" aria-label="Пост WK">
+        <h1>Пост WK</h1>
+        <p class="sub">
+          Подробности по заказам и обучению: где посмотреть и как записаться.
+        </p>
+
+        <ul>
+          <li>
+            <div class="bullet-title">Магазин на Etsy</div>
+            <div class="bullet-text">
+              Мы создали магазин на Etsy, где можно оформить заказ.
+            </div>
+          </li>
+          <li>
+            <div class="bullet-title">МК на Boosty</div>
+            <div class="bullet-text">
+              Запустили мастер-классы на Boosty — материалы и поддержка в одном месте.
+            </div>
+          </li>
+          <li>
+            <div class="bullet-title">Запись на заказы</div>
+            <div class="bullet-text">
+              Открыта запись на заказы по телефону: <strong>80909425796</strong>.
+            </div>
+          </li>
+        </ul>
+
+        <div class="cta">
+          <div class="phone">
+            Для записи звоните по номеру<br />
+            <strong>80909425796</strong>
+          </div>
+          <a class="btn" href="tel:80909425796" aria-label="Позвонить 80909425796">
+            Позвонить
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <footer>
+          Если хотите, добавим ссылку на Etsy и Boosty прямо в эту страницу.
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
+
